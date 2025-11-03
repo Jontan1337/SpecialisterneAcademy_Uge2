@@ -46,7 +46,7 @@ The project has been developed and tested on:
 1. **Clone the repository from GitHub:**
 
    ```bash
-   git clone https://github.com/jontan1337/Specialisterne_Academy.git
+   git clone https://github.com/jontan1337/SpecialisterneAcademy_Uge2.git
    ```
 
 2. **Install dependencies:**
